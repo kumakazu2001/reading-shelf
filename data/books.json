@@ -1,7 +1,21 @@
 {
  "schema": 2,
- "generated_at": "2026-11-23T20:41:32",
+ "generated_at": "2026-11-29T19:43:05",
  "books": [
+  {
+   "id": "9784794980748",
+   "title": "パランティア",
+   "author": "堀内進之介/",
+   "category": "社会・思想",
+   "date": "2026-11-29",
+   "chars": 383,
+   "isbn": "9784794980748",
+   "cover": "covers/9784794980748.jpg",
+   "memo_level": "private",
+   "excerpt": [],
+   "has_memo": true,
+   "memo": null
+  },
   {
    "id": "9784478125496",
    "title": "やっぱり権力",
